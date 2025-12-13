@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class Celsiustofahrenheit {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        // Input temperature in Fahrenheit
+        
+        double fahrenheit = scanner.nextDouble();
+
+        // Convert to Celsius
+        double celsius = (9.0/ 5) * (Celsius- 32);
+
+        // Display result
+        System.out.println( celsius);
+
+        scanner.close();
+    }
+}
+
+    
